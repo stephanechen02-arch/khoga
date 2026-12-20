@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "today's 4 routine items ticked or not: skincare morning, skincare evening, evening stretching, reading; count done today",
+  "asked": "",
+  "theme": false,
+  "build": "meds",
+  "things": ["cream jar", "bathroom mirror", "yoga mat", "book with bookmark", "sun and moon", "bedside lamp"],
+  "ideas": [
+    {
+      "name": "Jour et nuit",
+      "body": "widget split in a pale dawn band and a deep night band, sun and moon marks",
+      "holds": "band = time of day, its items sit in it; ring filled = done; count top",
+      "detail": "no clock times, no pictures",
+      "own": false,
+      "ground": "#FFF3E8, #F2C9A8, #2E2A5C, #4B4690; dark #17152E",
+      "type": "rounded",
+      "rows": "icon, name, empty ring that becomes a check",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Arc du jour",
+      "body": "a sun-to-moon arc across the top with 4 dots placed at their hour",
+      "holds": "dot place = moment of day, dot fill = done, count under the arc",
+      "detail": "no item names on the arc, names in rows below",
+      "own": false,
+      "ground": "#FBF7F2, #E9A178, #5B5BD6, #2B2D42; dark #16161F",
+      "type": "rounded",
+      "rows": "name with time word, check box at the end",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Marque-pages",
+      "body": "4 bookmark ribbons hanging from the top edge, one per habit",
+      "holds": "ribbon full color = done, 20% = open; names under the ribbons",
+      "detail": "no list, no count text in small",
+      "own": false,
+      "ground": "#F7F3EE, #C8553D, #2F6F62, #E0B354; dark #1E1B18",
+      "type": "default",
+      "rows": "one ribbon column per habit",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Carte blanche",
+      "body": "white card, ink names, gray meta, sage accent for ticks and a 7-day dot row",
+      "holds": "count as hero, checks in sage, past week as dots",
+      "detail": "no motif, no bands",
+      "own": false,
+      "ground": "#FFFFFF, #1C1C1E, #8E8E93, #4E8F6A; dark #1C1C1E",
+      "type": "default",
+      "rows": "name, small gray moment word, check circle",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}

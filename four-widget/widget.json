@@ -1,0 +1,26 @@
+{
+ "skill": "608f8014.fd25a157",
+ "harness": "1.1",
+ "name": "Ce soir au four",
+ "prompt": "Widget qui me donne chaque soir une idée de plat simple et sain, avec ingrédients et instructions pas à pas, pour mon four combiné air fryer, pour éviter les fast-foods et la malbouffe. D'abord des plats avec ce que j'ai dans mon frigo et placard : une boîte de poulet déjà découpé (boîte 500 ml), un oignon, une carotte, de l'ail, deux paquets de nouilles udon, 1 paquet de 6 nouilles instantanées.",
+ "look": {
+  "level": 3,
+  "style": "Oven dial",
+  "idea": "Le plat de ce soir, son temps et l'étape en cours",
+  "hero": "Minutes de cuisson dans l'anneau",
+  "palette": "crème chaude, encre brune, accent orange",
+  "type": "rounded",
+  "archetype": "ring"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
