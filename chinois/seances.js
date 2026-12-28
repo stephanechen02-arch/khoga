@@ -1,7 +1,7 @@
 // Dans t : [mot|pinyin|sens]. Dans q : la bonne réponse est toujours la première (la page les mélange).
 const SEANCES=[
 {c:'寄',z:'一个包裹的旅程',fr:"Le voyage d'un colis",
-v:['如今，10分钟就能运送1949年全年的快递','https://www.bilibili.com/video/BV1UfsmeNE3E/',"Le transport de colis en Chine, de 1949 à aujourd'hui. Note trois chiffres entendus."],
+v:['《AI快递员》中国物流业小尖兵','https://www.youtube.com/watch?v=5scWnG8sv20',"Reportage de la chaîne singapourienne 8world sur les robots de la logistique chinoise. Note trois tâches confiées aux robots."],
 t:[
 ['晚上十点，小林在手机上下了一个[订单|dìngdān|commande]，买了一双运动鞋。','À 22 h, Xiao Lin passe une commande sur son téléphone : une paire de chaussures de sport.'],
 ['几秒钟以后，[仓库|cāngkù|entrepôt]的系统就收到了信息，机器人把[货架|huòjià|étagère, rayonnage]送到工作人员面前。',"Quelques secondes plus tard, le système de l'entrepôt reçoit l'information et un robot apporte l'étagère devant l'employé."],
@@ -39,7 +39,7 @@ q:[
 ['选词填空：学习____为了考试，____为了自己。',['不是……而是……','虽然……但是……','只要……就……','因为……所以……'],'不是 A 而是 B : « non pas A, mais B ».']],
 oral:'raconte un objet inutile que tu refuses de jeter, avec 舍不得 et 反而.'},
 {c:'年',z:'回家过年',fr:'Rentrer pour le Nouvel An',
-v:['为什么中国人要过年？一期带你看懂春节起源！','https://www.bilibili.com/video/BV1PffqYNEeK/',"L'origine du Nouvel An chinois. Note deux coutumes et leur raison."],
+v:['过年小知识：中国人为什么要过年？','https://www.youtube.com/watch?v=FUZvl7uiQEo',"L'origine du Nouvel An chinois. Note deux coutumes et leur raison."],
 t:[
 ['二〇二七年的春节是二月六日，可是王浩从十二月就开始[盼望|pànwàng|attendre avec impatience]回家了。',"Le Nouvel An chinois 2027 tombe le 6 février, mais Wang Hao attend son retour depuis décembre."],
 ['[传说|chuánshuō|la légende dit que]古代有一只叫“年”的[怪兽|guàishòu|monstre]，每到[除夕|chúxī|veille du Nouvel An]就出来伤人。',"La légende dit qu'autrefois un monstre nommé « Nian » sortait chaque veille de Nouvel An pour attaquer les gens."],
@@ -58,7 +58,7 @@ q:[
 ['选词填空：这个故事从古代一直____到现在。',['流传','盼望','拜年','团圆'],'流传到现在 : transmis jusqu’à nos jours.']],
 oral:'compare le Nouvel An chinois et Noël en France, avec 习俗 et 无论.'},
 {c:'智',z:'机器怎么学习？',fr:'Comment une machine apprend-elle ?',
-v:['人工智能是如何工作的？机器学习和神经网络又是什么？','https://www.bilibili.com/video/BV1SH4y1A7DA/',"L'apprentissage automatique expliqué par 李永乐. Débit natif rapide : vise l'idée générale, pas chaque mot."],
+v:['【人工智能】什么是神经网络','https://www.youtube.com/watch?v=Mb6TGZOnyfk',"Les réseaux de neurones expliqués avec des chiffres manuscrits, par la chaîne 最佳拍档. Vise l'idée générale, pas chaque mot."],
 t:[
 ['教孩子认识猫的时候，我们不会先给他讲一大堆[规则|guīzé|règle]。',"Pour apprendre à un enfant à reconnaître un chat, on ne commence pas par lui exposer une foule de règles."],
 ['我们只是指着猫说：“看，这是猫。”看得多了，孩子[自然|zìrán|naturellement]就认识了。','On montre un chat et on dit : « Regarde, c’est un chat. » À force d’en voir, l’enfant les reconnaît tout seul.'],
@@ -77,7 +77,7 @@ q:[
 ['选词填空：昨天下了大雪，____航班取消了。',['因此','否则','何况','除非'],'因此 introduit la conséquence ; 否则 = sinon.']],
 oral:"explique l'apprentissage automatique à un enfant, avec 数据, 猜 et 误差."},
 {c:'城',z:'地铁上的四十分钟',fr:'Quarante minutes de métro',
-v:['早上挤地铁，中午叫外卖，晚上刷手机，打工人如鲠在喉的一天丨王小伟 一席','https://www.bilibili.com/video/BV1mW421w7BL/',"Conférence 一席 sur la journée d'un salarié. Regarde le début et retiens une critique de l'orateur."],
+v:['【半小时精读】《日常的深处：日用之物如何改变了我们的生活》','https://www.youtube.com/watch?v=tvcyVolOuCU',"Présentation d'un livre sur les objets du quotidien et notre façon de vivre. Regarde le début et retiens une critique."],
 t:[
 ['每天早上八点，张敏都要[挤|jǐ|se serrer, se frayer une place]进同一节地铁[车厢|chēxiāng|wagon, voiture]。','Chaque matin à 8 h, Zhang Min se serre dans la même voiture de métro.'],
 ['四十分钟的路上，几乎所有人都[低着头|dīzhe tóu|tête baissée]看手机。','Pendant les quarante minutes de trajet, presque tout le monde regarde son téléphone, tête baissée.'],
@@ -96,7 +96,7 @@ q:[
 ['选词填空：他平时不喝咖啡，只是____喝一杯。',['偶尔','始终','天天','从来'],'偶尔 : à l’occasion.']],
 oral:'décris ton propre trajet et ce que tu y changerais, avec 与其……不如…….'},
 {c:'拼',z:'不到最后一分，不放弃',fr:'Ne rien lâcher avant le dernier point',
-v:['【面对面】专访郎平：下半场的松弛与新生','https://www.bilibili.com/video/BV1uimABGESJ/',"Entretien avec 郎平, joueuse puis entraîneuse de volley. Regarde un extrait et note une phrase sur le changement de vie."],
+v:['2016里约奥运冠军热点 中国女排 郎平','https://www.youtube.com/watch?v=RC-leUiivWY',"郎平 et l'équipe championne olympique de 2016, celle du texte. Note une phrase sur la victoire."],
 t:[
 ['一九八一年，中国女排第一次获得世界[冠军|guànjūn|champion ; titre]，郎平是队里的主要[队员|duìyuán|joueur d’une équipe]。',"En 1981, l'équipe féminine chinoise de volley obtient son premier titre mondial ; Lang Ping en est une joueuse majeure."],
 ['二〇一六年，她以[主教练|zhǔjiàoliàn|entraîneur principal]的[身份|shēnfèn|qualité, identité]带队参加里约奥运会。',"En 2016, elle conduit l'équipe aux Jeux de Rio en tant qu'entraîneuse principale."],
